@@ -1,0 +1,11 @@
+Welcome to the Tsne wiki!
+# Tsne
+t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction that is particularly well suited for the visualization of high-dimensional datasets.
+The code disples a spatial map (i.e., scatterplot) with similar words from Word2Vec. The code would display the all the words or an indexed subset using either TSNE or PCA. The following python code is written as gist.
+The code uses the fantastic gensim library as it provides easy access to the raw word vectors and a great api to perform similarity queries. The code performs the following tasks:
+Import the libraries.
+Loads a pre-trained word2vec embedding
+computer is selected as the raw data and similar words are appended in the embedding vector to the matrix
+It tries to find the similar words and appends
+Then applies TSNE to teh matrix to project the words in a 2D space.
+Plots the 2D position of each word with a label.
